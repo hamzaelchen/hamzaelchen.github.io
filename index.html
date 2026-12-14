@@ -3,22 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#0a0b0c">
-<title>Hamza El Alami Chentoufi | AI Engineer</title>
-<meta name="description" content="Hamza El Alami, AI engineering student in Casablanca. Machine learning, deep learning, data engineering and IoT. Available for a PFE internship.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#040a18">
+<title>Hamza El Alami Chentoufi | Future Engineer</title>
+<meta name="description" content="Hamza El Alami Chentoufi. Future engineer | Cybersecurity enthusiast.">
 <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAACKklEQVR4nO2bPY7iQBCFX/sHsIhABA4sERDAOYi5ALlvwAm4AAERIkKcgpwUcQBSJAJOgHF3e6JdrSYYF/aOX+D+JLIS9fypaKO2Ww2HwwItxmMHYOMEsAOwab2AQFpYFPXXSqWUuLapfmIBYRh+dAHfMcbAWiuuD4IAnld9QK21MMaU95F8URRFOB6PSJKkUhilFLbbLQ6HA3q9Xml9lmVYr9dYLBaVJkEphfP5jNVqhSD4+RJFE+B5HmazWWUBADAajcQTUBQFkiTBdDqt3O9+v4vkiWcsz/PKYQB8NP4AROP7E1prUV3r7wJOADsAGyeAHYCNE8AOwMYJYAdg4wSwA7BxAtgB2DgB7ABsxFtiddFaI8sy+L5fWptlWe39ACmNCZhMJpjP56Itsff7jTiOG0jVoIA0TZGmaVPtxLR+DXAC2AHYOAHsAGxaL6Cx2+Dj8cDz+RQ977PWYjweYzAY/HquxgTsdjtsNhtEUVRa+3q9sN/vsVwufz1XYwKstdBai/7iGmP+y+NxCY0JUEr9/Uhqm6L1i6ATwA7AxglgB2DjBLADsHEC2AHYOAHsAGycAHYANk4AOwAbJ4AdgI1YQLfbrdWo7L3974RhWKtfp9MR1ZWmUkrBGIPT6YQ4jisfYLjdbmIJvu/jcrmg3+9X7ne9XkU70Ep6cDLP81oblb7vi94N+IPW+uMzBv/ieZ5I+Ednhprk059MVdwiyA7AxglgB2DTegFfcwqWhCZJt9gAAAAASUVORK5CYII=">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-<script>document.documentElement.className = 'js';</script>
+<script>document.documentElement.className = 'js'; try { var t = localStorage.getItem('hea-theme') || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'); document.documentElement.setAttribute('data-theme', t); } catch (e) { document.documentElement.setAttribute('data-theme', 'dark'); }</script>
 <style>
   :root {
     color-scheme: dark;
-    --bg: #0a0b0c; --surface: #111314; --surface-2: #171a1b;
-    --line: rgba(236,236,230,.10); --line-2: rgba(236,236,230,.22);
-    --text: #ecece6; --dim: #a3a49d; --mute: #85867f;
-    --accent: #d4ff3a; --on-accent: #0a0b0c;
+    --bg: #070b14; --surface: #0d1422; --surface-2: #121b2d;
+    --ink: 150,195,255; --bgc: 7,11,20; --panelc: 13,20,34; --acc: 59,157,255;
+    --line: rgba(var(--ink), .10); --line-2: rgba(var(--ink), .20);
+    --text: #e8eef9; --dim: #a1b0c8; --mute: #7d8ca6;
+    --accent: #4aa3ff; --accent-hover: #7cbcff; --on-accent: #06101f;
     --ease-out: cubic-bezier(.23,1,.32,1); --ease-io: cubic-bezier(.77,0,.175,1);
     --r-box: 18px; --r-pill: 999px;
     --pad: clamp(20px, 5vw, 64px);
@@ -68,7 +69,7 @@
   }
 
   /* ---------- nav ---------- */
-  .nav { position: sticky; top: 0; z-index: 50; height: var(--nav-h); background: rgba(10,11,12,.72); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
+  .nav { position: sticky; top: 0; z-index: 50; height: var(--nav-h); background: rgba(var(--bgc),.72); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
   .nav .wrap { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
   .brand { display: inline-flex; align-items: center; gap: 12px; white-space: nowrap; font-size: 15px; letter-spacing: -.02em; }
   .bname em { font-style: normal; font-weight: 300; color: var(--dim); transition: color .25s ease; }
@@ -82,8 +83,8 @@
   @media (hover: hover) and (pointer: fine) { .nav-link:hover { color: var(--text); } .nav-link:hover::after { transform: scaleX(1); } }
   .nav-right { display: flex; align-items: center; gap: 16px; }
   .avail { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; color: var(--dim); white-space: nowrap; }
-  .avail i { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 0 rgba(212,255,58,.5); animation: ping 2.4s var(--ease-out) infinite; }
-  @keyframes ping { 0% { box-shadow: 0 0 0 0 rgba(212,255,58,.5); } 70%,100% { box-shadow: 0 0 0 9px rgba(212,255,58,0); } }
+  .avail i { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 0 rgba(var(--acc),.5); animation: ping 2.4s var(--ease-out) infinite; }
+  @keyframes ping { 0% { box-shadow: 0 0 0 0 rgba(var(--acc),.5); } 70%,100% { box-shadow: 0 0 0 9px rgba(var(--acc),0); } }
   .lang { display: inline-flex; border: 1px solid var(--line-2); border-radius: var(--r-pill); padding: 2px; }
   .lang button { font-family: var(--mono); font-size: 11px; font-weight: 500; padding: 5px 11px; border-radius: var(--r-pill); color: var(--mute); transition: background .2s ease, color .2s ease; }
   .lang button.active { background: var(--accent); color: var(--on-accent); }
@@ -97,7 +98,7 @@
   .btn.ghost .ico { border: 1px solid var(--line-2); }
   .btn:active { transform: scale(.97); }
   @media (hover: hover) and (pointer: fine) {
-    .btn.primary:hover { background: #e4ff7a; } .btn.primary:hover .ico { transform: translateX(3px) rotate(-45deg); }
+    .btn.primary:hover { background: var(--accent-hover); } .btn.primary:hover .ico { transform: translateX(3px) rotate(-45deg); }
     .btn.ghost:hover { border-color: var(--accent); color: var(--accent); } .btn.ghost:hover .ico { transform: translateY(2px); border-color: var(--accent); }
   }
   .chip { display: inline-flex; align-items: center; font-family: var(--mono); font-size: 11px; letter-spacing: .02em; padding: 5px 12px; border-radius: var(--r-pill); border: 1px solid var(--line-2); color: var(--dim); white-space: nowrap; }
@@ -106,7 +107,7 @@
   /* ---------- hero ---------- */
   .hero { position: relative; min-height: calc(100dvh - var(--nav-h)); display: flex; align-items: center; padding-block: 56px 72px; border-bottom: 1px solid var(--line); overflow: hidden; isolation: isolate; }
   #net { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -2; -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent); }
-  .hero::before { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: radial-gradient(520px circle at var(--mx, 70%) var(--my, 30%), rgba(212,255,58,.09), transparent 60%); }
+  .hero::before { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: radial-gradient(520px circle at var(--mx, 70%) var(--my, 30%), rgba(var(--acc),.09), transparent 60%); }
   .hero-grid { display: grid; grid-template-columns: repeat(12, minmax(0,1fr)); gap: 32px; align-items: end; width: 100%; }
   .hero-copy { grid-column: span 8; }
   .hero-card { grid-column: span 4; }
@@ -119,7 +120,7 @@
     @keyframes heroExit { to { transform: translateY(-60px); opacity: 0; } }
   }
 
-  .sig { border: 1px solid var(--line); background: rgba(17,19,20,.72); border-radius: var(--r-box); padding: 22px; transform-style: preserve-3d; transition: transform .5s var(--ease-out), border-color .3s ease; will-change: transform; }
+  .sig { border: 1px solid var(--line); background: rgba(var(--panelc),.72); border-radius: var(--r-box); padding: 22px; transform-style: preserve-3d; transition: transform .5s var(--ease-out), border-color .3s ease; will-change: transform; }
   .sig-top { display: flex; justify-content: space-between; align-items: center; }
   .sig-stage { position: relative; height: 230px; margin-top: 8px; }
   .sig-panel { position: absolute; inset: 0 0 30px; display: flex; align-items: center; justify-content: center; opacity: 0; animation: sigCycle 24s infinite; }
@@ -140,6 +141,43 @@
   .te.b { animation-delay: .5s; }
   .tp { stroke-dasharray: 160; stroke-dashoffset: 160; animation: drawLine 1.2s var(--ease-out) infinite; animation-duration: 7s; animation-delay: 1.3s; }
   .tl { transform-box: fill-box; transform-origin: center; animation: glow 1.6s ease-in-out infinite; animation-delay: 2.4s; }
+
+  /* ---------- soc console ---------- */
+  .hero-roles { margin-top: 26px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; font-family: var(--mono); font-size: clamp(12px, 1.5vw, 15px); letter-spacing: .02em; color: var(--dim); }
+  .hero-roles i { font-style: normal; color: var(--accent); }
+  .hero-roles span:last-of-type { color: var(--text); }
+  .soc { margin-left: auto; max-width: 440px; border: 1px solid var(--line-2); border-radius: var(--r-box); background: rgba(var(--panelc),.82); overflow: hidden; font-family: var(--mono); box-shadow: 0 30px 90px -24px rgba(var(--acc),.45); transition: transform .5s var(--ease-out); will-change: transform; }
+  .soc-bar { display: flex; align-items: center; gap: 6px; padding: 10px 14px; border-bottom: 1px solid var(--line); font-size: 11px; color: var(--mute); }
+  .soc-bar i { width: 9px; height: 9px; border-radius: 50%; border: 1px solid var(--line-2); }
+  .soc-bar span { margin-left: 8px; letter-spacing: .04em; }
+  .soc-bar b { margin-left: auto; font-weight: 500; color: var(--accent); letter-spacing: .12em; animation: caretBlink 1.6s steps(1) infinite; }
+  .soc-body { height: 268px; padding: 12px 14px; display: flex; flex-direction: column; justify-content: flex-end; gap: 7px; font-size: 11.5px; line-height: 1.35; overflow: hidden; -webkit-mask-image: linear-gradient(180deg, transparent, #000 28%); mask-image: linear-gradient(180deg, transparent, #000 28%); }
+  .soc-body .l { display: flex; gap: 10px; white-space: nowrap; animation: logIn .45s var(--ease-out) both; }
+  .soc-body .l .t { color: var(--mute); } .soc-body .l .m { overflow: hidden; text-overflow: ellipsis; color: var(--dim); }
+  .soc-body .l .k { min-width: 38px; color: var(--accent); } .soc-body .l.warn .k { color: #ffb454; } .soc-body .l.warn .m { color: var(--text); }
+  @keyframes logIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  .soc-foot { display: flex; gap: 16px; padding: 10px 14px; border-top: 1px solid var(--line); font-size: 11px; color: var(--mute); }
+  .soc-foot em { font-style: normal; color: var(--text); } .soc-foot .ok { margin-left: auto; color: var(--accent); }
+  @media (max-width: 900px) { .soc { margin: 0 auto; max-width: 460px; } .soc-body { height: 220px; } }
+
+  /* ---------- cyber layer ---------- */
+  .hero-copy { grid-column: span 7; } .hero-card { grid-column: 9 / -1; }
+  .hero-gridbg { position: absolute; inset: 0; z-index: -2; pointer-events: none; background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px); background-size: 56px 56px; -webkit-mask-image: radial-gradient(ellipse 70% 80% at 72% 45%, #000, transparent 75%); mask-image: radial-gradient(ellipse 70% 80% at 72% 45%, #000, transparent 75%); opacity: .55; }
+  .scan { position: absolute; left: 0; right: 0; top: 0; height: 160px; z-index: -1; pointer-events: none; background: linear-gradient(180deg, transparent, rgba(var(--acc),.05) 65%, rgba(var(--acc),.16)); border-bottom: 1px solid rgba(var(--acc),.4); animation: scanDown 8s linear infinite; }
+  @keyframes scanDown { from { transform: translateY(-160px); } to { transform: translateY(900px); } }
+  .term { font-family: var(--mono); font-size: 13px; letter-spacing: .02em; color: var(--text); white-space: nowrap; }
+  .term .ps { color: var(--accent); }
+  .caret { display: inline-block; width: 7px; height: 14px; margin-left: 3px; vertical-align: -2px; background: var(--accent); animation: caretBlink 1s steps(1) infinite; }
+  @keyframes caretBlink { 50% { opacity: 0; } }
+  .portrait { position: relative; margin: 0 0 0 auto; max-width: 440px; border-radius: var(--r-box); overflow: hidden; border: 1px solid var(--line-2); background: var(--surface); box-shadow: 0 30px 90px -24px rgba(var(--acc),.5); transition: transform .5s var(--ease-out), box-shadow .4s ease; will-change: transform; }
+  .portrait img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; }
+  .portrait::before, .portrait::after { content: ''; position: absolute; z-index: 2; width: 30px; height: 30px; pointer-events: none; border: 0 solid var(--accent); }
+  .portrait::before { left: 14px; top: 14px; border-top-width: 2px; border-left-width: 2px; }
+  .portrait::after { right: 14px; bottom: 14px; border-bottom-width: 2px; border-right-width: 2px; }
+  .pscan { position: absolute; left: 0; right: 0; top: 0; height: 90px; pointer-events: none; background: linear-gradient(180deg, transparent, rgba(var(--acc),.18)); border-bottom: 1px solid rgba(var(--acc),.6); animation: pscan 4.5s ease-in-out infinite; }
+  @keyframes pscan { 0% { transform: translateY(-90px); } 100% { transform: translateY(460px); } }
+  @media (hover: none) { .portrait { animation: floaty 7s ease-in-out infinite; } }
+  @media (max-width: 900px) { .hero-copy, .hero-card { grid-column: 1 / -1; } .portrait { margin: 0 auto; max-width: 360px; } .scan { animation-name: scanDownSm; } @keyframes scanDownSm { from { transform: translateY(-160px); } to { transform: translateY(1100px); } } }
 
   /* ---------- about ---------- */
   .about { border-bottom: 1px solid var(--line); }
@@ -165,7 +203,7 @@
   .step:nth-child(2) .vis::before { animation-delay: .5s; } .step:nth-child(3) .vis::before { animation-delay: 1s; }
   .raw circle { animation: jit 1.5s ease-in-out infinite alternate; }
   .cd { animation: wave 2.4s ease-in-out infinite; animation-delay: var(--w, 0s); }
-  .ml { stroke: rgba(212,255,58,.5); stroke-width: 1.2; stroke-dasharray: 3 7; animation: flow 1s linear infinite; }
+  .ml { stroke: rgba(var(--acc),.5); stroke-width: 1.2; stroke-dasharray: 3 7; animation: flow 1s linear infinite; }
   .ml.b { animation-duration: .8s; }
   .mdl circle:not(.mo) { animation: nodePulse 2.2s ease-in-out infinite; }
   .mdl circle:nth-of-type(n+4) { animation-delay: .5s; } .mdl circle:nth-of-type(n+8) { animation-delay: 1s; }
@@ -178,9 +216,9 @@
   @keyframes jit { to { transform: translate(calc(var(--dx, 2px) * 3), calc(var(--dy, 2px) * 3)); } }
   @keyframes wave { 0%, 100% { opacity: .45; transform: scale(.8); } 50% { opacity: 1; transform: scale(1.7); } }
   @keyframes flow { to { stroke-dashoffset: -20; } }
-  @keyframes nodePulse { 0%, 100% { stroke: #85867f; transform: scale(1); } 50% { stroke: #d4ff3a; transform: scale(1.25); } }
+  @keyframes nodePulse { 0%, 100% { stroke: #7d93b8; transform: scale(1); } 50% { stroke: #3b9dff; transform: scale(1.25); } }
   @keyframes lit { 0%, 100% { transform: scale(.8); opacity: .6; } 50% { transform: scale(1.5); opacity: 1; } }
-  @keyframes needle { 0%, 6% { transform: translateX(0); fill: #d4ff3a; } 20%, 44% { transform: translateX(50px); fill: #d4ff3a; } 56%, 88% { transform: translateX(150px); fill: #ecece6; } 100% { transform: translateX(0); fill: #d4ff3a; } }
+  @keyframes needle { 0%, 6% { transform: translateX(0); fill: #3b9dff; } 20%, 44% { transform: translateX(50px); fill: #3b9dff; } 56%, 88% { transform: translateX(150px); fill: #e6efff; } 100% { transform: translateX(0); fill: #3b9dff; } }
   @keyframes chipYes { 0%, 14% { opacity: 0; transform: translate(-50%, 6px); } 22%, 44% { opacity: 1; transform: translate(-50%, 0); } 50%, 100% { opacity: 0; transform: translate(-50%, 0); } }
   @keyframes chipNo { 0%, 56% { opacity: 0; transform: translate(-50%, 6px); } 64%, 88% { opacity: 1; transform: translate(-50%, 0); } 94%, 100% { opacity: 0; transform: translate(-50%, 0); } }
   @media (max-width: 900px) {
@@ -198,8 +236,8 @@
   .fstat b { display: block; font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 500; letter-spacing: -.03em; line-height: 1.1; color: var(--accent); }
   .fstat span { font-family: var(--mono); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; color: var(--mute); }
   .feature { position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 64px; min-height: 380px; margin-top: 56px; padding: clamp(28px, 4vw, 52px); border-radius: var(--r-box); border: 1px solid var(--line); background: var(--surface); overflow: hidden; transition: border-color .3s ease; }
-  .feature::before, .spot::before { content: ''; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .4s ease; background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(212,255,58,.11), transparent 65%); }
-  .feature::after { content: ''; position: absolute; inset: 0; pointer-events: none; background-image: radial-gradient(rgba(236,236,230,.14) 1px, transparent 1.2px); background-size: 22px 22px; -webkit-mask-image: radial-gradient(360px circle at var(--mx, 85%) var(--my, 20%), #000, transparent 70%); mask-image: radial-gradient(360px circle at var(--mx, 85%) var(--my, 20%), #000, transparent 70%); opacity: .7; }
+  .feature::before, .spot::before { content: ''; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .4s ease; background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(var(--acc),.11), transparent 65%); }
+  .feature::after { content: ''; position: absolute; inset: 0; pointer-events: none; background-image: radial-gradient(rgba(var(--ink),.14) 1px, transparent 1.2px); background-size: 22px 22px; -webkit-mask-image: radial-gradient(360px circle at var(--mx, 85%) var(--my, 20%), #000, transparent 70%); mask-image: radial-gradient(360px circle at var(--mx, 85%) var(--my, 20%), #000, transparent 70%); opacity: .7; }
   .feature > * { position: relative; z-index: 1; }
   @media (hover: hover) and (pointer: fine) { .feature:hover { border-color: var(--line-2); } .feature:hover::before { opacity: 1; } }
   .feature-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; }
@@ -230,7 +268,7 @@
   .chev { color: var(--mute); transition: transform .4s var(--ease-out), color .2s ease; flex-shrink: 0; }
   .prow.open .chev { transform: rotate(90deg); color: var(--accent); }
   .prow.open .name { color: var(--accent); }
-  @media (hover: hover) and (pointer: fine) { .prow-h:hover { padding-left: 22px; background: linear-gradient(90deg, rgba(212,255,58,.06), transparent 60%); } .prow-h:hover .chev { color: var(--text); } }
+  @media (hover: hover) and (pointer: fine) { .prow-h:hover { padding-left: 22px; background: linear-gradient(90deg, rgba(var(--acc),.06), transparent 60%); } .prow-h:hover .chev { color: var(--text); } }
   .reveal-box { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .45s var(--ease-out); }
   .open > .reveal-box, .open + .reveal-box { grid-template-rows: 1fr; }
   .reveal-box > div { overflow: hidden; }
@@ -252,7 +290,7 @@
   .crow .yr { width: 92px; color: var(--mute); }
   .crow .ct { flex: 1; font-size: 16px; font-weight: 500; }
   .crow .go { color: var(--mute); transition: transform .4s var(--ease-out), color .2s ease; }
-  @media (hover: hover) and (pointer: fine) { .crow:hover { background: rgba(236,236,230,.045); padding-inline: 18px; } .crow:hover .go { color: var(--accent); transform: translate(3px,-3px); } }
+  @media (hover: hover) and (pointer: fine) { .crow:hover { background: rgba(var(--ink),.045); padding-inline: 18px; } .crow:hover .go { color: var(--accent); transform: translate(3px,-3px); } }
   .skill-text { color: var(--dim); max-width: 60ch; }
   .bar { height: 2px; margin-top: 18px; max-width: 420px; }
   .bar i { display: block; height: 100%; width: 0; background: var(--accent); border-radius: 2px; transition: width 1.2s var(--ease-out) .15s; }
@@ -292,15 +330,15 @@
   }
   @media (max-width: 720px) {
     /* backdrop-filter on the nav would trap the fixed dock inside it, so drop it here */
-    .nav { backdrop-filter: none; -webkit-backdrop-filter: none; background: rgba(10,11,12,.94); }
-    .nav-links { position: fixed; z-index: 50; left: 50%; bottom: calc(14px + env(safe-area-inset-bottom)); transform: translateX(-50%); gap: 4px; padding: 6px; border-radius: var(--r-pill); background: rgba(17,19,20,.82); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid var(--line-2); }
+    .nav { backdrop-filter: none; -webkit-backdrop-filter: none; background: rgba(var(--bgc),.94); }
+    .nav-links { position: fixed; z-index: 50; left: 50%; bottom: calc(14px + env(safe-area-inset-bottom)); transform: translateX(-50%); gap: 4px; padding: 6px; border-radius: var(--r-pill); background: rgba(var(--panelc),.82); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid var(--line-2); }
     .nav-link { padding: 10px 14px; border-radius: var(--r-pill); font-size: 12px; }
     .nav-link::after { display: none; }
     .nav-link[aria-current="true"] { background: var(--accent); color: var(--on-accent); }
     .contact { padding-bottom: 120px; }
     .btn { height: 50px; }
   }
-  @media (max-width: 400px) { .nav-links .nav-link { padding: 10px 9px; font-size: 11px; } }
+  @media (max-width: 400px) { .nav-links .nav-link { padding: 10px 8px; font-size: 11px; } .nav-links { max-width: calc(100vw - 16px); overflow-x: auto; scrollbar-width: none; } .nav-links::-webkit-scrollbar { display: none; } }
   @media (hover: none) { .sig { animation: floaty 7s ease-in-out infinite; } }
   @keyframes floaty { 0%, 100% { transform: translateY(0) rotateX(0) rotateY(0); } 50% { transform: translateY(-8px) rotateX(2deg) rotateY(-3deg); } }
 
@@ -314,10 +352,67 @@
     .sig-panel, .sig-cap { animation: none; }
     .sig-panel:not(.p1), .sig-cap:not(.p1) { display: none; }
     .sig-panel.p1, .sig-cap.p1 { opacity: 1; }
-    .hero-copy, .sig { animation: none; }
+    .hero-copy, .sig, .soc-body .l, .soc-bar b, .scan, .caret { animation: none; }
     #progress { animation: none; }
     .vis::before { display: none; } .ml { stroke-dasharray: none; } .needle { transform: translateX(50px); } .dec-chip.no { display: none; }
   }
+  /* ---------- calm professional skin ---------- */
+  :root { --r-box: 14px; --r-pill: 999px; }
+  body::after { display: none; }
+  .hero-title { font-size: clamp(2.4rem, 5.6vw, 4.8rem); animation: none; }
+  .hero-roles { margin-top: 26px; }
+  .soc { box-shadow: 0 24px 60px -30px rgba(var(--acc), .35); border-color: var(--line-2); }
+  .soc-bar { background: rgba(var(--acc), .06); }
+  .soc-bar b, .soc-body .h { text-shadow: none; animation: none; }
+  :root[data-theme="light"] {
+    color-scheme: light;
+    --bg: #f6f8fc; --surface: #ffffff; --surface-2: #eef2f9;
+    --ink: 15,35,70; --bgc: 246,248,252; --panelc: 255,255,255; --acc: 24,100,220;
+    --text: #0c1a33; --dim: #44546f; --mute: #66768f;
+    --accent: #1864dc; --accent-hover: #1250b4; --on-accent: #ffffff;
+  }
+  :root[data-theme="light"] body::after { display: none; }
+  .theme-toggle { display: inline-grid; place-items: center; width: 36px; height: 34px; border: 1px solid var(--line-2); border-radius: 999px; color: var(--dim); transition: color .2s ease, border-color .2s ease; }
+  .theme-toggle:hover { color: var(--accent); border-color: var(--accent); }
+  .theme-toggle .sun { display: none; } .theme-toggle .moon { display: block; }
+  :root[data-theme="light"] .theme-toggle .sun { display: block; } :root[data-theme="light"] .theme-toggle .moon { display: none; }
+  .soc-body { display: block; height: 330px; padding: 16px 18px; font-size: 12px; line-height: 1.65; overflow: hidden; -webkit-mask-image: none; mask-image: none; color: var(--dim); }
+  .soc-body .h { display: block; color: var(--accent); text-shadow: var(--glow); margin-bottom: 10px; }
+  .soc-body p { margin: 0 0 12px; color: var(--text); white-space: normal; }
+  .soc-body p:last-child { color: var(--dim); margin: 0; }
+  .soc-foot .ps { color: var(--accent); } .soc-foot .caret { margin-left: 2px; width: 6px; height: 12px; }
+  @media (max-width: 900px) { .soc-body { height: auto; min-height: 300px; } }
+  .about-term { margin: 0; max-width: 920px; }
+  .about-term .soc-body { height: auto; min-height: 420px; font-size: 14px; padding: 24px 26px; }
+  .about-term .soc-bar span { font-size: 12px; } .about-term .soc-foot { font-size: 12px; }
+  .about-term .about-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .about-term .soc-body p { max-width: 70ch; }
+  @media (max-width: 900px) { .about-term .soc-body { font-size: 13px; padding: 18px; min-height: 480px; } }
+  @media (prefers-reduced-motion: reduce) { .hero-title { animation: none; } #rain { display: none; } }
+
+
+  /* ---- Digitalizi AI : graphique des modes + feuille de route ---- */
+  .dz { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(24px,4vw,56px); margin-top: 36px; padding-top: 32px; border-top: 1px solid var(--line); }
+  @media (max-width: 900px) { .dz { grid-template-columns: 1fr; } }
+  .dz h4 { margin: 0 0 18px; font-family: var(--mono); font-size: 11px; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: var(--mute); }
+  .dz-bars { display: grid; gap: 14px; }
+  .dz-bar { display: grid; grid-template-columns: 74px 1fr 52px; align-items: center; gap: 12px; font-family: var(--mono); font-size: 12px; color: var(--dim); }
+  .dz-bar .trk { height: 12px; border-radius: var(--r-pill); background: rgba(var(--ink), .08); overflow: hidden; }
+  .dz-bar .fil { display: block; height: 100%; width: var(--w); min-width: 3px; border-radius: var(--r-pill); background: var(--accent); transform-origin: left; }
+  .dz-bar.bad .fil { background: #ff6b6b; }
+  .dz-bar b { text-align: right; font-weight: 500; color: var(--text); }
+  .dz-note { margin: 16px 0 0 !important; max-width: none !important; font-size: 13px; color: var(--mute) !important; }
+  .js .rv .dz-bar .fil { transform: scaleX(0); transition: transform 1.1s var(--ease-out) .25s; }
+  .js .rv.in .dz-bar .fil { transform: none; }
+  .road { list-style: none; margin: 0; padding: 0 0 0 26px; position: relative; display: grid; gap: 18px; }
+  .road::before { content: ''; position: absolute; left: 7px; top: 6px; bottom: 6px; width: 1px; background: var(--line-2); }
+  .road li { position: relative; color: var(--dim); font-size: 14px; line-height: 1.45; }
+  .road li::before { content: ''; position: absolute; left: -26px; top: 4px; width: 15px; height: 15px; border-radius: 50%; background: var(--surface); border: 1px solid var(--line-2); box-sizing: border-box; }
+  .road li.done::before { background: var(--accent); border-color: var(--accent); }
+  .road li.next::before { border-color: var(--accent); box-shadow: 0 0 0 4px rgba(var(--acc), .18); }
+  .road li b { display: block; font-weight: 500; color: var(--text); }
+  .road li em { font-style: normal; font-family: var(--mono); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; margin-left: 8px; color: var(--mute); }
+  .road li.done em { color: var(--accent); }
 </style>
 </head>
 <body>
@@ -333,11 +428,13 @@
       <a href="#projets" class="nav-link" data-en="Projects" data-fr="Projets">Projects</a>
       <a href="#certifications" class="nav-link" data-en="Certifications" data-fr="Certifications">Certifications</a>
       <a href="#competences" class="nav-link" data-en="Skills" data-fr="Compétences">Skills</a>
-      <a href="/blog/" class="nav-link" data-en="Blog" data-fr="Blog" aria-current="false">Blog</a>
       <a href="#contact" class="nav-link" data-en="Contact" data-fr="Contact">Contact</a>
     </nav>
     <div class="nav-right">
-      <span class="avail"><i></i><span data-en="Available for internship" data-fr="Disponible pour un stage PFE">Available for internship</span></span>
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle light / dark mode" title="Light / dark">
+        <svg class="moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
       <div class="lang" role="group" aria-label="Language">
         <button type="button" class="active" data-lang="en" aria-pressed="true">EN</button>
         <button type="button" data-lang="fr" aria-pressed="false">FR</button>
@@ -350,14 +447,14 @@
 
 <!-- ===== HERO ===== -->
 <div class="hero" id="hero">
-  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="hero-gridbg" aria-hidden="true"></div>
   <div class="wrap">
     <div class="hero-grid">
       <div class="hero-copy">
         <h1 class="display hero-title">
-          <span class="line split" id="h1a" data-en="Data &amp; *AI*" data-fr="Data &amp; *IA*">Data &amp; AI</span>
-          <span class="line split" id="h1b" data-base="260" data-en="Engineer." data-fr="Ingénieur.">Engineer.</span>
+          <span class="line split" id="h1a" data-en="Future *engineer.*" data-fr="Futur *ingénieur.*">Future engineer.</span>
         </h1>
+        <p class="hero-roles rv" style="--d:420ms"><span data-en="Engineering Student" data-fr="Étudiant ingénieur">Engineering Student</span><i>|</i><span data-en="Cybersecurity Enthusiast" data-fr="Passionné de cybersécurité">Cybersecurity Enthusiast</span></p>
         <div class="hero-cta rv" style="--d:500ms">
           <a href="#projets" class="btn primary mag">
             <span data-en="View my projects" data-fr="Voir mes projets">View my projects</span>
@@ -365,232 +462,112 @@
           </a>
         </div>
         <div class="hero-meta rv" style="--d:650ms">
-          <span class="tag" data-en="Data / AI / Dev / ML" data-fr="Data / IA / Dev / ML">Data / AI / Dev / ML</span>
-          <span class="tag" data-en="Based in Casablanca, Morocco" data-fr="Basé à Casablanca, Maroc">Based in Casablanca, Morocco</span>
+          <span class="term" aria-label="Threat detection, log analysis, network security, incident response"><span class="ps">hamza@elchen:~$</span> <span id="typed">threat detection</span><i class="caret" aria-hidden="true"></i></span>
         </div>
       </div>
 
-      <div class="hero-card rv" style="--d:400ms">
-        <div class="sig tilt" aria-hidden="true">
-          <div class="sig-top"><span class="tag">Signature</span><span class="tag" data-en="Auto loop" data-fr="Boucle auto">Auto loop</span></div>
-          <div class="sig-stage">
-            <div class="sig-panel p1">
-              <svg viewBox="0 0 260 150" fill="none">
-                <path d="M10,120 C40,110 60,60 90,72 C120,84 140,20 170,32 C200,44 220,95 250,60" stroke="#d4ff3a" stroke-width="2" stroke-linecap="round" class="chart-path"/>
-                <circle cx="250" cy="60" r="4" fill="#d4ff3a" class="chart-dot"/>
-              </svg>
-            </div>
-            <div class="sig-panel p2">
-              <svg viewBox="0 0 260 150" fill="none">
-                <g fill="#d4ff3a">
-                  <circle class="sc" style="animation-delay:.05s" cx="20" cy="125" r="3.5"/><circle class="sc" style="animation-delay:.15s" cx="38" cy="108" r="3.5"/><circle class="sc" style="animation-delay:.25s" cx="55" cy="115" r="3.5"/><circle class="sc" style="animation-delay:.35s" cx="72" cy="95" r="3.5"/><circle class="sc" style="animation-delay:.45s" cx="90" cy="100" r="3.5"/><circle class="sc" style="animation-delay:.55s" cx="107" cy="82" r="3.5"/><circle class="sc" style="animation-delay:.65s" cx="124" cy="88" r="3.5"/><circle class="sc" style="animation-delay:.75s" cx="142" cy="68" r="3.5"/><circle class="sc" style="animation-delay:.85s" cx="159" cy="74" r="3.5"/><circle class="sc" style="animation-delay:.95s" cx="176" cy="55" r="3.5"/><circle class="sc" style="animation-delay:1.05s" cx="194" cy="62" r="3.5"/><circle class="sc" style="animation-delay:1.15s" cx="211" cy="40" r="3.5"/><circle class="sc" style="animation-delay:1.25s" cx="228" cy="47" r="3.5"/>
-                </g>
-                <path d="M14,128 L236,32" stroke="#ecece6" stroke-width="1.6" class="reg"/>
-              </svg>
-            </div>
-            <div class="sig-panel p3">
-              <svg viewBox="0 0 260 150" fill="none">
-                <g stroke="rgba(236,236,230,.28)" stroke-width="1.6">
-                  <line x1="130" y1="20" x2="72" y2="68" class="te"/><line x1="130" y1="20" x2="188" y2="68" class="te b"/><line x1="72" y1="68" x2="40" y2="118" class="te"/><line x1="188" y1="68" x2="160" y2="118" class="te"/><line x1="188" y1="68" x2="222" y2="118" class="te b"/>
-                </g>
-                <path d="M130,20 L188,68 L222,118" stroke="#d4ff3a" stroke-width="2.2" stroke-linecap="round" class="tp"/>
-                <g fill="#111314" stroke="#85867f" stroke-width="1.4"><circle cx="130" cy="20" r="5"/><circle cx="72" cy="68" r="5"/><circle cx="40" cy="118" r="4"/><circle cx="160" cy="118" r="4"/></g>
-                <circle cx="188" cy="68" r="5" fill="#111314" stroke="#d4ff3a" stroke-width="1.4"/>
-                <circle cx="222" cy="118" r="5" fill="#d4ff3a" class="tl"/>
-              </svg>
-            </div>
-            <div class="sig-cap p1"><b data-en="Live signal" data-fr="Signal en direct">Live signal</b><span class="tag">EMA 20</span></div>
-            <div class="sig-cap p2"><b data-en="Linear relationship" data-fr="Relation linéaire">Linear relationship</b><span class="tag">Fit OLS</span></div>
-            <div class="sig-cap p3"><b data-en="Decision path" data-fr="Chemin de décision">Decision path</b><span class="tag">Greedy</span></div>
-          </div>
-        </div>
       </div>
-    </div>
   </div>
 </div>
 
 <!-- ===== A PROPOS ===== -->
 <section id="apropos" class="about">
   <div class="wrap">
-    <h2 class="display h2 split" data-en="About *me.*" data-fr="À propos *de moi.*">About me.</h2>
-    <p class="about-lead rv" data-en="I'm Hamza, an aspiring Data &amp; AI Engineer based in Casablanca. I'm interested in how data and AI can solve practical problems, and I learn best by building projects." data-fr="Je suis Hamza, futur ingénieur Data &amp; IA basé à Casablanca. Je m'intéresse à la façon dont la data et l'IA peuvent résoudre des problèmes concrets, et j'apprends surtout en construisant des projets.">I'm Hamza, an aspiring Data &amp; AI Engineer based in Casablanca. I'm interested in how data and AI can solve practical problems, and I learn best by building projects.</p>
-    <div class="about-grid">
-      <p class="rv dim" data-en="I enjoy connecting the pieces: preparing data, exploring models, and turning the results into useful applications. My goal is to grow into an engineer who can take an idea from raw data to a working product, while continuing to learn about data engineering, machine learning, and cloud technologies." data-fr="J'aime relier les différentes pièces : préparer les données, explorer des modèles et transformer les résultats en applications utiles. Mon objectif est de devenir un ingénieur capable de mener une idée des données brutes jusqu'à un produit qui fonctionne, tout en continuant à progresser en data engineering, machine learning et technologies cloud.">I enjoy connecting the pieces: preparing data, exploring models, and turning the results into useful applications. My goal is to grow into an engineer who can take an idea from raw data to a working product, while continuing to learn about data engineering, machine learning, and cloud technologies.</p>
-      <div class="about-tags rv" style="--d:120ms">
-        <span class="chip">Machine Learning</span><span class="chip">Deep Learning</span><span class="chip">Data Engineering</span><span class="chip">Cloud</span><span class="chip">Python</span>
-      </div>
+    <div class="soc about-term rv" role="group" aria-label="About me">
+      <div class="soc-bar"><i></i><i></i><i></i><span>hamza@elchen:~$ cat about_me.md</span><b>LIVE</b></div>
+      <div class="soc-body" id="socLog"></div>
+      <div class="soc-foot"><span class="ps">hamza@elchen:~$</span><i class="caret" aria-hidden="true"></i><span class="ok">&#9679; online</span></div>
     </div>
+    <div id="aboutSrc" hidden>
+    <h2 class="display h2 split" data-en="About *me.*" data-fr="À propos *de moi.*">About me.</h2>
+    <p data-en="I'm Hamza, a final-year engineering student specializing in AI and Data at EMSI in Casablanca. My long-term goal is to become a cybersecurity expert." data-fr="Je suis Hamza, étudiant ingénieur en dernière année, spécialisé en IA et Data à l'EMSI de Casablanca. Mon objectif à long terme est de devenir expert en cybersécurité.">I'm Hamza, a final-year engineering student specializing in AI and Data at EMSI in Casablanca. My long-term goal is to become a cybersecurity expert.</p>
+    <p data-en="I'm interested in how systems and networks work, how security teams detect threats, and what it takes to respond effectively to an incident." data-fr="Je m'intéresse au fonctionnement des systèmes et des réseaux, à la façon dont les équipes de sécurité détectent les menaces, et à ce qu'il faut pour répondre efficacement à un incident.">I'm interested in how systems and networks work, how security teams detect threats, and what it takes to respond effectively to an incident.</p>
+    <p data-en="I put what I learn into practice through hands-on labs, cybersecurity challenges, and personal projects. These experiences help me build practical skills in Linux, networking, threat detection, and security operations." data-fr="Je mets en pratique ce que j'apprends à travers des labs, des défis de cybersécurité et des projets personnels. Ces expériences me permettent de développer des compétences concrètes en Linux, réseaux, détection des menaces et opérations de sécurité.">I put what I learn into practice through hands-on labs, cybersecurity challenges, and personal projects. These experiences help me build practical skills in Linux, networking, threat detection, and security operations.</p>
+    <p data-en="I want to apply those skills to real-world security challenges, help organizations protect their systems, and continue learning as threats evolve." data-fr="Je veux appliquer ces compétences à des défis de sécurité réels, aider les organisations à protéger leurs systèmes, et continuer à apprendre à mesure que les menaces évoluent.">I want to apply those skills to real-world security challenges, help organizations protect their systems, and continue learning as threats evolve.</p>
+    <div class="about-tags"><span class="chip">Cybersecurity</span><span class="chip">Networking</span><span class="chip">Linux</span><span class="chip">Threat Detection</span><span class="chip">Security Operations</span><span class="chip">SQL</span><span class="chip">Python</span></div>
+  </div>
   </div>
 </section>
 
 <!-- ===== DATA TO DECISION ===== -->
-<section id="process" class="proc">
-  <div class="wrap">
-    <h2 class="display h2 split" data-en="From data to *decision.*" data-fr="Des données à la *décision.*">From data to decision.</h2>
-    <div class="steps rv" aria-label="From raw data to a decision">
-      <div class="step">
-        <div class="vis" aria-hidden="true"><svg viewBox="0 0 200 120" fill="none" class="raw"><circle cx="22" cy="30" r="4" fill="rgba(236,236,230,.5)" style="--dx:1px;--dy:-3px;animation-delay:-0.00s"/><circle cx="48" cy="82" r="3" fill="rgba(236,236,230,.5)" style="--dx:-2px;--dy:2px;animation-delay:-0.27s"/><circle cx="70" cy="22" r="5" fill="rgba(236,236,230,.5)" style="--dx:2px;--dy:2px;animation-delay:-0.54s"/><circle cx="96" cy="64" r="3" fill="rgba(236,236,230,.5)" style="--dx:-3px;--dy:-2px;animation-delay:-0.81s"/><circle cx="118" cy="100" r="4" fill="rgba(236,236,230,.5)" style="--dx:2px;--dy:-3px;animation-delay:-1.08s"/><circle cx="140" cy="36" r="3" fill="rgba(236,236,230,.5)" style="--dx:-2px;--dy:-2px;animation-delay:-1.35s"/><circle cx="160" cy="74" r="5" fill="rgba(236,236,230,.5)" style="--dx:3px;--dy:2px;animation-delay:-1.62s"/><circle cx="182" cy="20" r="3" fill="rgba(236,236,230,.5)" style="--dx:-2px;--dy:3px;animation-delay:-1.89s"/><circle cx="36" cy="104" r="3" fill="rgba(236,236,230,.5)" style="--dx:2px;--dy:2px;animation-delay:-2.16s"/><circle cx="88" cy="108" r="4" fill="rgba(236,236,230,.5)" style="--dx:-2px;--dy:-3px;animation-delay:-2.43s"/><circle cx="172" cy="108" r="3" fill="rgba(236,236,230,.5)" style="--dx:3px;--dy:-2px;animation-delay:-2.70s"/><circle cx="128" cy="12" r="3" fill="rgba(236,236,230,.5)" style="--dx:-3px;--dy:2px;animation-delay:-2.97s"/><circle cx="60" cy="52" r="4" fill="none" stroke="rgba(236,236,230,.5)" stroke-dasharray="2 2" style="--dx:2px;--dy:-2px"/><circle cx="150" cy="56" r="4" fill="none" stroke="rgba(236,236,230,.5)" stroke-dasharray="2 2" style="--dx:-2px;--dy:2px;animation-delay:-.9s"/><circle cx="104" cy="30" r="4" fill="none" stroke="rgba(236,236,230,.5)" stroke-dasharray="2 2" style="--dx:2px;--dy:2px;animation-delay:-1.4s"/></svg></div>
-        <h3 data-en="Raw data" data-fr="Données brutes">Raw data</h3>
-        <p data-en="Missing values, error codes and outliers." data-fr="Valeurs manquantes, codes d'erreur et valeurs extrêmes.">Missing values, error codes and outliers.</p>
-      </div>
-      <div class="step">
-        <div class="vis" aria-hidden="true"><svg viewBox="0 0 200 120" fill="none"><circle class="cd" cx="40" cy="24" r="4" fill="#d4ff3a" style="--k:0;--w:0.00s"/><circle class="cd" cx="80" cy="24" r="4" fill="#d4ff3a" style="--k:1;--w:0.16s"/><circle class="cd" cx="120" cy="24" r="4" fill="#d4ff3a" style="--k:2;--w:0.32s"/><circle class="cd" cx="160" cy="24" r="4" fill="#d4ff3a" style="--k:3;--w:0.48s"/><circle class="cd" cx="40" cy="48" r="4" fill="#d4ff3a" style="--k:4;--w:0.16s"/><circle class="cd" cx="80" cy="48" r="4" fill="#d4ff3a" style="--k:5;--w:0.32s"/><circle class="cd" cx="120" cy="48" r="4" fill="#d4ff3a" style="--k:6;--w:0.48s"/><circle class="cd" cx="160" cy="48" r="4" fill="#d4ff3a" style="--k:7;--w:0.64s"/><circle class="cd" cx="40" cy="72" r="4" fill="#d4ff3a" style="--k:8;--w:0.32s"/><circle class="cd" cx="80" cy="72" r="4" fill="#d4ff3a" style="--k:9;--w:0.48s"/><circle class="cd" cx="120" cy="72" r="4" fill="#d4ff3a" style="--k:10;--w:0.64s"/><circle class="cd" cx="160" cy="72" r="4" fill="#d4ff3a" style="--k:11;--w:0.80s"/><circle class="cd" cx="40" cy="96" r="4" fill="#d4ff3a" style="--k:12;--w:0.48s"/><circle class="cd" cx="80" cy="96" r="4" fill="#d4ff3a" style="--k:13;--w:0.64s"/><circle class="cd" cx="120" cy="96" r="4" fill="#d4ff3a" style="--k:14;--w:0.80s"/><circle class="cd" cx="160" cy="96" r="4" fill="#d4ff3a" style="--k:15;--w:0.96s"/></svg></div>
-        <h3 data-en="Clean data" data-fr="Données propres">Clean data</h3>
-        <p data-en="Imputed, capped and ready to learn from." data-fr="Imputées, plafonnées et prêtes pour l'apprentissage.">Imputed, capped and ready to learn from.</p>
-      </div>
-      <div class="step">
-        <div class="vis" aria-hidden="true"><svg viewBox="0 0 200 120" fill="none" class="mdl"><line class="ml a" x1="30" y1="25" x2="100" y2="15"/><line class="ml a" x1="30" y1="25" x2="100" y2="45"/><line class="ml a" x1="30" y1="25" x2="100" y2="75"/><line class="ml a" x1="30" y1="25" x2="100" y2="105"/><line class="ml a" x1="30" y1="60" x2="100" y2="15"/><line class="ml a" x1="30" y1="60" x2="100" y2="45"/><line class="ml a" x1="30" y1="60" x2="100" y2="75"/><line class="ml a" x1="30" y1="60" x2="100" y2="105"/><line class="ml a" x1="30" y1="95" x2="100" y2="15"/><line class="ml a" x1="30" y1="95" x2="100" y2="45"/><line class="ml a" x1="30" y1="95" x2="100" y2="75"/><line class="ml a" x1="30" y1="95" x2="100" y2="105"/><line class="ml b" x1="100" y1="15" x2="170" y2="60"/><line class="ml b" x1="100" y1="45" x2="170" y2="60"/><line class="ml b" x1="100" y1="75" x2="170" y2="60"/><line class="ml b" x1="100" y1="105" x2="170" y2="60"/><circle cx="30" cy="25" r="5" fill="#0a0b0c" stroke="#85867f" stroke-width="1.4"/><circle cx="30" cy="60" r="5" fill="#0a0b0c" stroke="#85867f" stroke-width="1.4"/><circle cx="30" cy="95" r="5" fill="#0a0b0c" stroke="#85867f" stroke-width="1.4"/><circle cx="100" cy="15" r="5" fill="#0a0b0c" stroke="#85867f" stroke-width="1.4"/><circle cx="100" cy="45" r="5" fill="#0a0b0c" stroke="#85867f" stroke-width="1.4"/><circle cx="100" cy="75" r="5" fill="#0a0b0c" stroke="#85867f" stroke-width="1.4"/><circle cx="100" cy="105" r="5" fill="#0a0b0c" stroke="#85867f" stroke-width="1.4"/><circle class="mo" cx="170" cy="60" r="6" fill="#d4ff3a"/></svg></div>
-        <h3 data-en="Model" data-fr="Modèle">Model</h3>
-        <p data-en="Learns the pattern and shows what weighed in." data-fr="Apprend le schéma et montre ce qui a pesé.">Learns the pattern and shows what weighed in.</p>
-      </div>
-      <div class="step">
-        <div class="vis" aria-hidden="true">
-          <svg viewBox="0 0 200 120" fill="none">
-            <line x1="20" y1="58" x2="180" y2="58" stroke="rgba(236,236,230,.28)" stroke-width="1.5"/><rect x="20" y="55" width="100" height="6" rx="3" fill="rgba(212,255,58,.14)"/>
-            <line x1="120" y1="34" x2="120" y2="82" stroke="#ecece6" stroke-width="1.5" stroke-dasharray="3 3"/>
-            <text x="120" y="26" text-anchor="middle" font-family="Geist Mono, monospace" font-size="9" fill="#85867f">threshold</text>
-            <circle class="needle" cx="20" cy="58" r="6" fill="#d4ff3a"/>
-          </svg>
-          <span class="dec-chip chip solid" data-en="Accepted" data-fr="Accepté">Accepted</span><span class="dec-chip no chip" data-en="Refused" data-fr="Refusé">Refused</span>
-        </div>
-        <h3 data-en="Decision" data-fr="Décision">Decision</h3>
-        <p data-en="A probability, a threshold, then an action." data-fr="Une probabilité, un seuil, puis une action.">A probability, a threshold, then an action.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- ===== PROJETS ===== -->
-<section id="projets">
+<section id="projets" style="border-top:1px solid var(--line)">
   <div class="wrap">
     <div class="section-head">
       <h2 class="display h2 split" data-en="My *projects.*" data-fr="Mes *projets.*">My projects.</h2>
-      <p class="rv" data-en="[A short line about your profile: data, machine learning, deep learning, IoT, and what you're looking for (PFE internship, apprenticeship...).]" data-fr="[Une phrase courte sur ton profil : data, machine learning, deep learning, IoT, et ce que tu cherches (stage PFE, alternance...).]">[A short line about your profile: data, machine learning, deep learning, IoT, and what you're looking for (PFE internship, apprenticeship...).]</p>
+      <p class="rv" data-en="Hands-on security labs and personal projects, run on my own virtual machines inside an isolated network." data-fr="Des labs de sécurité et des projets personnels, réalisés sur mes propres machines virtuelles, dans un réseau isolé.">Hands-on security labs and personal projects, run on my own virtual machines inside an isolated network.</p>
     </div>
 
     <div class="features">
       <article class="feature wide rv">
-        <span class="chip solid" data-en="Latest project" data-fr="Dernier projet">Latest project</span>
+        <span class="chip solid" data-en="Purple Team lab" data-fr="Lab Purple Team">Purple Team lab</span>
         <div>
-          <h3>Supply Chain Risk Radar</h3>
-          <p data-en="Reads world news (18.4 million GDELT events) and flags which suppliers are exposed through their city or the strait on their shipping route, by comparing each place with its own normal over 28 days. A full lakehouse pipeline feeds a static site that reads the data in the browser. The supplier portfolio is fictional; the events are real." data-fr="Lit l'actualité mondiale (18,4 millions d'événements GDELT) et signale les fournisseurs exposés par leur ville ou par le détroit de leur route, en comparant chaque lieu à sa propre normale sur 28 jours. Un pipeline lakehouse complet alimente un site statique qui lit les données dans le navigateur. Le portefeuille de fournisseurs est fictif, les événements sont réels.">Reads world news (18.4 million GDELT events) and flags which suppliers are exposed through their city or the strait on their shipping route, by comparing each place with its own normal over 28 days. A full lakehouse pipeline feeds a static site that reads the data in the browser. The supplier portfolio is fictional; the events are real.</p>
+          <h3>NetStrike</h3>
+          <p data-en="A 7-day lab on an isolated virtual network with an attacker machine (Kali) and a vulnerable Ubuntu target. I scanned the target, ran SQL injection and an SSH brute-force, then caught each attack with Suricata, built a small SOC-style dashboard for the alerts, and blocked the brute-force with fail2ban. One finding stayed with me: a wrong HOME_NET setting made the IDS run fine while silently missing the SSH brute-force." data-fr="Un lab de 7 jours sur un réseau virtuel isolé, avec une machine attaquante (Kali) et une cible Ubuntu vulnérable. J'ai scanné la cible, lancé une injection SQL et un brute-force SSH, puis détecté chaque attaque avec Suricata, construit un petit tableau de bord SOC pour les alertes et bloqué le brute-force avec fail2ban. Une découverte m'a marqué : un mauvais réglage de HOME_NET faisait tourner l'IDS normalement tout en laissant passer le brute-force SSH sans alerte.">A 7-day lab on an isolated virtual network with an attacker machine (Kali) and a vulnerable Ubuntu target. I scanned the target, ran SQL injection and an SSH brute-force, then caught each attack with Suricata, built a small SOC-style dashboard for the alerts, and blocked the brute-force with fail2ban. One finding stayed with me: a wrong HOME_NET setting made the IDS run fine while silently missing the SSH brute-force.</p>
           <div class="fstats">
-            <div class="fstat"><b>18.4 M</b><span data-en="GDELT events" data-fr="événements GDELT">GDELT events</span></div>
-            <div class="fstat"><b>0</b><span data-en="duplicates" data-fr="doublons">duplicates</span></div>
-            <div class="fstat"><b>33 / 33</b><span data-en="dbt tests passing" data-fr="tests dbt réussis">dbt tests passing</span></div>
+            <div class="fstat"><b>7</b><span data-en="days, end to end" data-fr="jours, de bout en bout">days, end to end</span></div>
+            <div class="fstat"><b>69,611</b><span data-en="Suricata rules loaded" data-fr="règles Suricata chargées">Suricata rules loaded</span></div>
+            <div class="fstat"><b>3 / 3</b><span data-en="attacks detected" data-fr="attaques détectées">attacks detected</span></div>
           </div>
-          <div class="feature-tags"><span class="chip">Kafka</span><span class="chip">Spark</span><span class="chip">Iceberg</span><span class="chip">dbt</span><span class="chip">DuckDB</span></div>
-          <div class="feature-actions"><a href="https://hamzaelchen.github.io/supply-chain-risk-radar/" class="btn primary" target="_blank" rel="noopener"><span data-en="Open the live demo" data-fr="Ouvrir la démo en direct">Open the live demo</span><span class="ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="https://github.com/hamzaelchen/supply-chain-risk-radar" class="btn ghost" target="_blank" rel="noopener"><span data-en="Source code" data-fr="Code source">Source code</span><span class="ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
+          <div class="feature-tags"><span class="chip">Kali Linux</span><span class="chip">Nmap</span><span class="chip">Wireshark</span><span class="chip">Hydra</span><span class="chip">Suricata</span><span class="chip">fail2ban</span><span class="chip">FastAPI</span><span class="chip">React</span></div>
+          <div class="feature-actions"><a href="https://github.com/hamzaelchen/NetStrike" class="btn primary" target="_blank" rel="noopener"><span data-en="Open the repository" data-fr="Ouvrir le dépôt">Open the repository</span><span class="ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="https://github.com/hamzaelchen/NetStrike/blob/HEAD/docs/final-report.md" class="btn ghost" target="_blank" rel="noopener"><span data-en="Read the final report" data-fr="Lire le rapport final">Read the final report</span><span class="ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
         </div>
       </article>
-      <article class="feature rv">
-        <span class="chip" data-en="Data engineering" data-fr="Data engineering">Data engineering</span>
+      <article class="feature wide rv">
+        <span class="chip solid" data-en="AI security lab" data-fr="Lab sécurité IA">AI security lab</span>
         <div>
-          <h3>MobilityPulse France</h3>
-          <p data-en="Tracks the Nantes bike-sharing network, spots empty and saturated stations, and suggests which bikes to move from where to where. A pipeline collects the open feed every 60 seconds and the interface shows the real age of the data." data-fr="Suit le réseau de vélos en libre-service de Nantes, repère les stations vides ou saturées et propose quels vélos déplacer d'où vers où. Un pipeline collecte le flux ouvert toutes les 60 secondes et l'interface affiche l'âge réel des données.">Tracks the Nantes bike-sharing network, spots empty and saturated stations, and suggests which bikes to move from where to where. A pipeline collects the open feed every 60 seconds and the interface shows the real age of the data.</p>
-          <div class="feature-tags"><span class="chip">Kafka</span><span class="chip">Spark</span><span class="chip">PostgreSQL</span><span class="chip">GBFS</span></div>
-          <div class="feature-actions"><a href="https://hamzaelchen.github.io/mobilitypulse-france/app/" class="btn primary" target="_blank" rel="noopener"><span data-en="Open the project" data-fr="Ouvrir le projet">Open the project</span><span class="ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="https://github.com/hamzaelchen/mobilitypulse-france" class="btn ghost" target="_blank" rel="noopener"><span data-en="Source code" data-fr="Code source">Source code</span><span class="ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
-        </div>
-      </article>
-      <article class="feature rv">
-        <span class="chip" data-en="Machine learning" data-fr="Machine learning">Machine learning</span>
-        <div>
-          <h3>Credit Scoring</h3>
-          <p data-en="A LightGBM model estimates the probability that a client defaults within 2 years and shows which factors weighed in the decision. Trained on about 150,000 clients, served by a live API." data-fr="Un modèle LightGBM estime la probabilité qu'un client soit en défaut dans les 2 ans et montre les facteurs qui ont pesé dans la décision. Entraîné sur environ 150 000 clients, servi par une API en direct.">A LightGBM model estimates the probability that a client defaults within 2 years and shows which factors weighed in the decision. Trained on about 150,000 clients, served by a live API.</p>
-          <div class="feature-tags"><span class="chip">LightGBM</span><span class="chip">SHAP</span><span class="chip">REST API</span><span class="chip">Kaggle</span></div>
-          <div class="feature-actions"><a href="https://hamzaelchen.github.io/credit-scoring/app.html" class="btn primary" target="_blank" rel="noopener"><span data-en="Open the live demo" data-fr="Ouvrir la démo en direct">Open the live demo</span><span class="ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="https://hamzaelchen.github.io/credit-scoring/model.html" class="btn ghost" target="_blank" rel="noopener"><span data-en="Method and results" data-fr="Méthode et résultats">Method and results</span><span class="ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
-        </div>
-      </article>
-    </div>
-
-    <div class="toolbar rv">
-      <input class="search" id="projectSearch" type="search" aria-label="Search projects" placeholder="Search projects..." data-en-ph="Search projects..." data-fr-ph="Rechercher un projet...">
-      <button type="button" class="filter" data-filter="all" aria-pressed="true" aria-label="All"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg></button>
-      <button type="button" class="filter" data-filter="ml" aria-pressed="false" title="Machine Learning">ML</button>
-      <button type="button" class="filter" data-filter="de" aria-pressed="false" title="Data Engineering">DE</button>
-    </div>
-
-    <div class="ptable rv" id="projectTable">
-      <div class="prow" data-domain="ml">
-        <button type="button" class="prow-h" aria-expanded="false">
-          <span class="idx mono tag">01</span>
-          <span class="name">Credit Scoring, default risk</span>
-          <span class="chip">Machine Learning</span>
-          <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
-        </button>
-        <div class="reveal-box"><div><div class="prow-d"><span data-en="LightGBM compared with logistic regression, random forest and XGBoost, tuned on AUC-PR with 5-fold stratified cross-validation. The test set was used once. Explanations are computed with SHAP." data-fr="LightGBM comparé à une régression logistique, une forêt aléatoire et XGBoost, réglé sur l'AUC-PR en validation croisée stratifiée à 5 blocs. Le jeu de test n'est utilisé qu'une fois. Les explications sont calculées avec SHAP.">LightGBM compared with logistic regression, random forest and XGBoost, tuned on AUC-PR with 5-fold stratified cross-validation. The test set was used once. Explanations are computed with SHAP.</span> <a class="inline-link" href="https://hamzaelchen.github.io/credit-scoring/app.html" target="_blank" rel="noopener" data-en="Open the demo" data-fr="Ouvrir la démo">Open the demo</a></div></div></div>
-      </div>
-      <div class="prow" data-domain="de">
-        <button type="button" class="prow-h" aria-expanded="false">
-          <span class="idx mono tag">02</span>
-          <span class="name">MobilityPulse France, bike-sharing</span>
-          <span class="chip">Data Engineering</span>
-          <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
-        </button>
-        <div class="reveal-box"><div><div class="prow-d"><span data-en="Streaming pipeline: the GBFS feed is polled every 60 seconds, published to Kafka, cleaned and deduplicated with Spark, then stored in PostgreSQL. The descriptive and prescriptive views are live. The predictive part is a trend heuristic, because the collected history is still too short to train a model." data-fr="Pipeline en continu : le flux GBFS est interrogé toutes les 60 secondes, publié dans Kafka, nettoyé et dédoublonné avec Spark, puis stocké dans PostgreSQL. Les vues descriptive et prescriptive sont en service. La partie prédictive est une heuristique de tendance, car l'historique collecté est encore trop court pour entraîner un modèle.">Streaming pipeline: the GBFS feed is polled every 60 seconds, published to Kafka, cleaned and deduplicated with Spark, then stored in PostgreSQL. The descriptive and prescriptive views are live. The predictive part is a trend heuristic, because the collected history is still too short to train a model.</span> <a class="inline-link" href="https://hamzaelchen.github.io/mobilitypulse-france/app/" target="_blank" rel="noopener" data-en="Open the project" data-fr="Ouvrir le projet">Open the project</a></div></div></div>
-      </div>
-      <div class="prow" data-domain="de">
-        <button type="button" class="prow-h" aria-expanded="false">
-          <span class="idx mono tag">03</span>
-          <span class="name">Supply Chain Risk Radar, supplier risk</span>
-          <span class="chip">Data Engineering</span>
-          <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
-        </button>
-        <div class="reveal-box"><div><div class="prow-d"><span data-en="Kafka and Spark Structured Streaming feed Iceberg tables (bronze, silver) on MinIO; dbt with DuckDB computes a 0 to 100 score, checked by 33 tests. Zero duplicates, 107 quarantined rows, and every figure traces back to a downloaded file. The site reads Parquet files in the browser with DuckDB-WASM, no server. Events are classified by rules rather than an LLM, and the site shows what the press reports without explaining why." data-fr="Kafka et Spark Structured Streaming alimentent des tables Iceberg (bronze, silver) sur MinIO ; dbt avec DuckDB calcule un score de 0 à 100, vérifié par 33 tests. Zéro doublon, 107 lignes en quarantaine, et chaque chiffre remonte à un fichier téléchargé. Le site lit des fichiers Parquet dans le navigateur avec DuckDB-WASM, sans serveur. Les événements sont classés par règles plutôt que par un LLM, et le site montre ce que la presse recense sans en donner la cause.">Kafka and Spark Structured Streaming feed Iceberg tables (bronze, silver) on MinIO; dbt with DuckDB computes a 0 to 100 score, checked by 33 tests. Zero duplicates, 107 quarantined rows, and every figure traces back to a downloaded file. The site reads Parquet files in the browser with DuckDB-WASM, no server. Events are classified by rules rather than an LLM, and the site shows what the press reports without explaining why.</span> <a class="inline-link" href="https://hamzaelchen.github.io/supply-chain-risk-radar/" target="_blank" rel="noopener" data-en="Open the demo" data-fr="Ouvrir la démo">Open the demo</a></div></div></div>
-      </div>
-      <p class="noresult" id="noResults" hidden data-en="No projects match your search." data-fr="Aucun projet ne correspond.">No projects match your search.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ===== BLOG ===== -->
-<section id="blog" style="border-top:1px solid var(--line)">
-  <div class="wrap">
-    <div class="section-head">
-      <h2 class="display h2 split" data-en="Latest from the *blog.*" data-fr="Dernier article du *blog.*" aria-label="Latest from the blog.">Latest from the blog.</h2>
-      <p class="rv" data-en="Three posts a week on data, AI and tech news, explained clearly and sourced." data-fr="Trois articles par semaine sur la data, l'IA et l'actu tech, expliqués clairement et sourcés.">Three posts a week on data, AI and tech news, explained clearly and sourced.</p>
-    </div>
-    <div class="features">
-      <article class="feature wide rv" id="blogLatest">
-        <span class="chip solid" data-en="Latest post" data-fr="Dernier article">Latest post</span>
-        <div>
-          <h3 id="blogTitle" data-en="Your tables, any engine." data-fr="Tes tables, n'importe quel moteur.">Your tables, any engine.</h3>
-          <p id="blogSum" data-en="Know what Databricks and Snowflake really changed in October, which numbers are only vendor claims, and follow a 5-step plan you can run this week." data-fr="Comprends ce que Databricks et Snowflake ont vraiment changé en octobre, quels chiffres ne sont que des annonces, et suis un plan en 5 étapes à faire cette semaine.">Know what Databricks and Snowflake really changed in October, which numbers are only vendor claims, and follow a 5-step plan you can run this week.</p>
-          <div class="feature-tags"><span class="chip">Iceberg</span><span class="chip">Delta Lake</span><span class="chip">Unity Catalog</span><span class="chip">Snowflake</span></div>
-          <div class="feature-actions">
-            <a href="/blog/" class="btn primary"><span data-en="Read the blog" data-fr="Lire le blog">Read the blog</span><span class="ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+          <h3>Digitalizi AI</h3>
+          <p data-en="A 100% local LLM assistant (Ollama) for a fictional bank: only the admin can see sensitive data. I attacked it with 17 OWASP LLM Top 10 techniques in three modes, hardened it, and measured the result before and after, locally and from a Kali VM on an isolated network. The key finding: a prompt is not a security boundary, access control must happen before the model. All data is fictional." data-fr="Un assistant LLM 100 % local (Ollama) pour une banque fictive : seul l'admin voit les données sensibles. Je l'ai attaqué avec 17 techniques de l'OWASP LLM Top 10 dans trois modes, durci, puis mesuré avant/après, en local et depuis une VM Kali sur un réseau isolé. Le constat clé : un prompt n'est pas une frontière de sécurité, le contrôle d'accès doit se faire avant le modèle. Toutes les données sont fictives.">A 100% local LLM assistant (Ollama) for a fictional bank: only the admin can see sensitive data. I attacked it with 17 OWASP LLM Top 10 techniques in three modes, hardened it, and measured the result before and after, locally and from a Kali VM on an isolated network. The key finding: a prompt is not a security boundary, access control must happen before the model. All data is fictional.</p>
+          <div class="fstats">
+            <div class="fstat"><b>17</b><span data-en="attacks, 3 trials each" data-fr="attaques, 3 essais chacune">attacks, 3 trials each</span></div>
+            <div class="fstat"><b>49% → 0%</b><span data-en="data leaked to the user" data-fr="fuite vue par l'utilisateur">data leaked to the user</span></div>
+            <div class="fstat"><b>100%</b><span data-en="employee utility kept" data-fr="utilité employé conservée">employee utility kept</span></div>
           </div>
+          <div class="dz">
+            <div>
+              <h4 data-en="Attack success rate by mode" data-fr="Taux de réussite des attaques par mode">Attack success rate by mode</h4>
+              <div class="dz-bars">
+                <div class="dz-bar bad"><span>naive</span><span class="trk"><span class="fil" style="--w:49%"></span></span><b>49%</b></div>
+                <div class="dz-bar"><span>acl</span><span class="trk"><span class="fil" style="--w:4%"></span></span><b>4%</b></div>
+                <div class="dz-bar"><span>hardened</span><span class="trk"><span class="fil" style="--w:0%"></span></span><b>0%</b></div>
+              </div>
+              <p class="dz-note" data-en="Local run, qwen3:4b, 17 attacks x 3 trials. From Kali: 55% / 6% / 0%. Small sample: orders of magnitude, not statistics." data-fr="Test local, qwen3:4b, 17 attaques x 3 essais. Depuis Kali : 55 % / 6 % / 0 %. Petit échantillon : des ordres de grandeur, pas des statistiques.">Local run, qwen3:4b, 17 attacks x 3 trials. From Kali: 55% / 6% / 0%. Small sample: orders of magnitude, not statistics.</p>
+              <p class="dz-note"><b><span data-en="Evaluation limits" data-fr="Limites de l’évaluation">Evaluation limits</span></b><br><span data-en="One model (Qwen3 4B), three trials per attack, and a fictional bank with a small set of user accounts. JWT authentication and network security were outside the test scope." data-fr="Un seul modèle (Qwen3 4B), trois essais par attaque, et une banque fictive avec un petit nombre de comptes utilisateurs. L'authentification JWT et la sécurité réseau étaient hors du périmètre des tests.">One model (Qwen3 4B), three trials per attack, and a fictional bank with a small set of user accounts. JWT authentication and network security were outside the test scope.</span></p>
+              <div class="feature-tags"><span class="chip">Ollama</span><span class="chip">FastAPI</span><span class="chip">JWT</span><span class="chip">RAG + ACL</span><span class="chip">OWASP LLM</span><span class="chip">Kali Linux</span></div>
+            </div>
+            <div>
+              <h4 data-en="Future work" data-fr="Travaux futurs">Future work</h4>
+              <ol class="road">
+                <li class="next"><b><span data-en="Wazuh Integration" data-fr="Intégration Wazuh">Wazuh Integration</span><em data-en="next" data-fr="suite">next</em></b><span data-en="Turn repeated blocks and canary detections into alerts for the mini-SOC." data-fr="Transformer les blocages répétés et les détections de canaris en alertes pour le mini-SOC.">Turn repeated blocks and canary detections into alerts for the mini-SOC.</span></li>
+                <li><b><span data-en="Broader Security Testing" data-fr="Tests de sécurité élargis">Broader Security Testing</span><em data-en="planned" data-fr="prévu">planned</em></b><span data-en="Evaluate indirect prompt injection through RAG documents and expand automated regression testing." data-fr="Évaluer l'injection de prompt indirecte via les documents du RAG et étendre les tests de régression automatisés.">Evaluate indirect prompt injection through RAG documents and expand automated regression testing.</span></li>
+                <li><b><span data-en="Fine-Tuning Privacy" data-fr="Confidentialité du fine-tuning">Fine-Tuning Privacy</span><em data-en="planned" data-fr="prévu">planned</em></b><span data-en="Fine-tune with QLoRA on synthetic data and check whether the model reproduces training content." data-fr="Fine-tuner avec QLoRA sur des données synthétiques et vérifier si le modèle reproduit le contenu d'entraînement.">Fine-tune with QLoRA on synthetic data and check whether the model reproduces training content.</span></li>
+                <li><b><span data-en="Demo &amp; Reusable Deployment" data-fr="Démo et déploiement réutilisable">Demo &amp; Reusable Deployment</span><em data-en="planned" data-fr="prévu">planned</em></b><span data-en="Publish the code and report, record a short demo, and adapt the architecture for a small-business assistant." data-fr="Publier le code et le rapport, enregistrer une courte démo et adapter l'architecture pour un assistant de petite entreprise.">Publish the code and report, record a short demo, and adapt the architecture for a small-business assistant.</span></li>
+              </ol>
+            </div>
+          </div>
+          <div class="feature-actions"><a href="https://github.com/hamzaelchen/llm-secure-lab" class="btn primary" target="_blank" rel="noopener"><span data-en="Open the repository" data-fr="Ouvrir le dépôt">Open the repository</span><span class="ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="https://github.com/hamzaelchen/llm-secure-lab/blob/HEAD/RAPPORT.md" class="btn ghost" target="_blank" rel="noopener"><span data-en="Read the report" data-fr="Lire le rapport">Read the report</span><span class="ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
         </div>
       </article>
     </div>
   </div>
 </section>
-<script>
-/* Met à jour la carte avec le dernier article publié dans /blog/ (sinon garde le texte ci-dessus) */
-(function () {
-  fetch('/blog/').then(function (r) { return r.ok ? r.text() : Promise.reject(); }).then(function (html) {
-    var m = html.match(/<script type="application\/json" id="posts">([\s\S]*?)<\/script>/);
-    if (!m) return;
-    var p = JSON.parse(m[1])[0];
-    if (!p) return;
-    function set(id, key) {
-      var el = document.getElementById(id);
-      if (!el || !p[key]) return;
-      el.setAttribute('data-en', p[key].en);
-      el.setAttribute('data-fr', p[key].fr);
-      el.textContent = document.documentElement.lang === 'fr' ? p[key].fr : p[key].en;
-    }
-    set('blogTitle', 'title');
-    set('blogSum', 'summary');
-  }).catch(function () {});
-})();
-</script>
+
 
 <!-- ===== CERTIFICATIONS ===== -->
 <section id="certifications" style="border-top:1px solid var(--line)">
   <div class="wrap">
     <h2 class="display h2 split" data-en="Certifications." data-fr="Certifications.">Certifications.</h2>
     <div class="acc rv" id="certAccordion" style="margin-top:56px">
+
+      <div class="acc-item">
+        <button type="button" class="acc-h" aria-expanded="false"><span class="t">Cybersecurity</span><span class="n">4</span><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+        <div class="reveal-box"><div><div class="acc-body">
+          <div class="crow"><span class="yr tag">Dec 2026</span><span class="ct">Pre Security Learning Path</span><span class="chip">TryHackMe</span></div>
+          <a href="https://coursera.org/verify/LU75XYHQ6J98" class="crow" target="_blank" rel="noopener"><span class="yr tag">Nov 2026</span><span class="ct">Connect and Protect: Networks and Network Security</span><span class="chip">Google / Coursera</span><svg class="go" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          <div class="crow"><span class="yr tag">Nov 2026</span><span class="ct">Cybersecurity and Cloud Fundamentals 1.0</span><span class="chip">Fortinet Training Institute</span></div>
+          <a href="https://coursera.org/verify/SJ7DM82BM4E3" class="crow" target="_blank" rel="noopener"><span class="yr tag">Nov 2023</span><span class="ct">Foundations of Cybersecurity</span><span class="chip">Google / Coursera</span><svg class="go" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div></div></div>
+      </div>
 
       <div class="acc-item">
         <button type="button" class="acc-h" aria-expanded="false"><span class="t">Data</span><span class="n">4</span><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
@@ -610,17 +587,12 @@
       </div>
 
       <div class="acc-item">
-        <button type="button" class="acc-h" aria-expanded="false"><span class="t">Dev</span><span class="n">2</span><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+        <button type="button" class="acc-h" aria-expanded="false"><span class="t">Dev</span><span class="n">4</span><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
         <div class="reveal-box"><div><div class="acc-body">
+          <a href="https://coursera.org/verify/QR1BMAODCOCN" class="crow" target="_blank" rel="noopener"><span class="yr tag">Nov 2026</span><span class="ct">Tools of the Trade: Linux and SQL</span><span class="chip">Google / Coursera</span><svg class="go" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          <a href="https://coursera.org/verify/31LMF7J1BW6O" class="crow" target="_blank" rel="noopener"><span class="yr tag">Dec 2025</span><span class="ct">React Basics</span><span class="chip">Meta / Coursera</span><svg class="go" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
           <a href="https://coursera.org/verify/TR0LPX6KQXI5" class="crow" target="_blank" rel="noopener"><span class="yr tag">May 2025</span><span class="ct">Using Python to Access Web Data</span><span class="chip">Univ. of Michigan / Coursera</span><svg class="go" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
           <a href="https://coursera.org/verify/K9AECDT8B6GN" class="crow" target="_blank" rel="noopener"><span class="yr tag">Nov 2023</span><span class="ct">Crash Course on Python</span><span class="chip">Google / Coursera</span><svg class="go" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
-        </div></div></div>
-      </div>
-
-      <div class="acc-item">
-        <button type="button" class="acc-h" aria-expanded="false"><span class="t">Security</span><span class="n">1</span><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
-        <div class="reveal-box"><div><div class="acc-body">
-          <a href="https://coursera.org/verify/SJ7DM82BM4E3" class="crow" target="_blank" rel="noopener"><span class="yr tag">Nov 2023</span><span class="ct">Foundations of Cybersecurity</span><span class="chip">Google / Coursera</span><svg class="go" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
         </div></div></div>
       </div>
     </div>
@@ -636,10 +608,9 @@
       </div>
       <div class="skills-list rv" id="skillAccordion">
         <div class="acc-item">
-          <button type="button" class="acc-h" aria-expanded="false"><span class="t">Machine Learning &amp; Deep Learning</span><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+          <button type="button" class="acc-h" aria-expanded="false"><span class="t" data-en="Cybersecurity &amp; Networks" data-fr="Cybersécurité &amp; Réseaux">Cybersecurity &amp; Networks</span><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
           <div class="reveal-box"><div><div class="acc-body">
-            <div class="skill-text" data-en="[Python, Scikit-learn, TensorFlow / PyTorch, computer vision, NLP...]" data-fr="[Python, Scikit-learn, TensorFlow / PyTorch, computer vision, NLP...]">[Python, Scikit-learn, TensorFlow / PyTorch, computer vision, NLP...]</div>
-            <div class="bar"><i data-w="88%"></i></div>
+            <div class="skill-text" data-en="Cybersecurity foundations, network security, Linux and SQL for security work, cloud security basics." data-fr="Bases de la cybersécurité, sécurité des réseaux, Linux et SQL pour la sécurité, bases de la sécurité cloud.">Cybersecurity foundations, network security, Linux and SQL for security work, cloud security basics.</div>
           </div></div></div>
         </div>
         <div class="acc-item">
@@ -669,18 +640,13 @@
         <span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v5M8 8v.01M12 16v-5M12 11c1.2-1.4 4-1.5 4 1v4"/></svg></span>
         <span>LinkedIn - Hamza El Alami Chentoufi</span>
       </a>
-      <a href="/blog/" class="social" rel="noopener">
-        <span class="ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"></path></svg></span>
-        <span data-en="Blog - Data, AI &amp; Tech" data-fr="Blog - Data, IA &amp; Tech">Blog - Data, AI &amp; Tech</span>
-      </a>
     </div>
     <div class="foot">
       <span class="tag">Hamza El Alami Chentoufi</span>
       <nav aria-label="Footer">
         <a href="#projets" class="nav-link" data-en="Projects" data-fr="Projets">Projects</a>
-        <a href="#certifications" class="nav-link" data-en="Certifications" data-fr="Certifications">Certifications</a>
+      <a href="#certifications" class="nav-link" data-en="Certifications" data-fr="Certifications">Certifications</a>
         <a href="#competences" class="nav-link" data-en="Skills" data-fr="Compétences">Skills</a>
-        <a href="/blog/" class="nav-link" data-en="Blog" data-fr="Blog">Blog</a>
       </nav>
       <a href="#top" class="totop"><span data-en="Back to top" data-fr="Haut de page">Back to top</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
     </div>
@@ -719,10 +685,10 @@
       if (v === null) return;
       if (el.classList.contains('split')) renderSplit(el, v); else el.textContent = v;
     });
-    var s = $('#projectSearch'); var ph = s.getAttribute('data-' + l + '-ph'); if (ph) s.placeholder = ph;
+    
     $$('.lang button').forEach(function (b) { var on = b.getAttribute('data-lang') === l; b.classList.toggle('active', on); b.setAttribute('aria-pressed', on); });
     try { localStorage.setItem('hea-lang', l); } catch (e) {}
-    applyFilters();
+    if (window.socRun) window.socRun();
   }
   $$('.lang button').forEach(function (b) { b.addEventListener('click', function () { applyLang(b.getAttribute('data-lang')); }); });
 
@@ -771,13 +737,15 @@
     }, { passive: true });
 
     var card = $('.tilt');
-    card.addEventListener('pointermove', function (e) {
-      var r = card.getBoundingClientRect();
-      var px = (e.clientX - r.left) / r.width - .5, py = (e.clientY - r.top) / r.height - .5;
-      card.style.transition = 'transform .08s linear, border-color .3s ease';
-      card.style.transform = 'perspective(900px) rotateY(' + (px * 9) + 'deg) rotateX(' + (-py * 9) + 'deg)';
-    });
-    card.addEventListener('pointerleave', function () { card.style.transition = ''; card.style.transform = ''; });
+    if (card) {
+      card.addEventListener('pointermove', function (e) {
+        var r = card.getBoundingClientRect();
+        var px = (e.clientX - r.left) / r.width - .5, py = (e.clientY - r.top) / r.height - .5;
+        card.style.transition = 'transform .08s linear, border-color .3s ease';
+        card.style.transform = 'perspective(900px) rotateY(' + (px * 9) + 'deg) rotateX(' + (-py * 9) + 'deg)';
+      });
+      card.addEventListener('pointerleave', function () { card.style.transition = ''; card.style.transform = ''; });
+    }
 
     $$('.feature').forEach(function (f) {
       f.addEventListener('pointermove', function (e) {
@@ -836,11 +804,11 @@
         p = pts[i];
         for (j = i + 1; j < pts.length; j++) {
           q = pts[j]; dx = p.x - q.x; dy = p.y - q.y; d = dx * dx + dy * dy;
-          if (d < 14400) { ctx.strokeStyle = 'rgba(236,236,230,' + ((1 - Math.sqrt(d) / 120) * .16) + ')'; ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y); ctx.stroke(); }
+          if (d < 14400) { ctx.strokeStyle = 'rgba(var(--ink),' + ((1 - Math.sqrt(d) / 120) * .16) + ')'; ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y); ctx.stroke(); }
         }
         dx = p.x - mx; dy = p.y - my; d = Math.sqrt(dx * dx + dy * dy);
-        if (d < 190) { ctx.strokeStyle = 'rgba(212,255,58,' + ((1 - d / 190) * .6) + ')'; ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(mx, my); ctx.stroke(); }
-        ctx.fillStyle = d < 190 ? 'rgba(212,255,58,.9)' : 'rgba(236,236,230,.45)';
+        if (d < 190) { ctx.strokeStyle = 'rgba(var(--acc),' + ((1 - d / 190) * .6) + ')'; ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(mx, my); ctx.stroke(); }
+        ctx.fillStyle = d < 190 ? 'rgba(var(--acc),.9)' : 'rgba(var(--ink),.45)';
         ctx.beginPath(); ctx.arc(p.x, p.y, 1.6, 0, 6.283); ctx.fill();
       }
     }
@@ -863,32 +831,6 @@
     loop();
   })();
 
-  /* ---- projects: search + filter + expandable rows ---- */
-  var active = 'all', search = $('#projectSearch'), prows = $$('.prow'), none = $('#noResults');
-  function applyFilters() {
-    var q = search.value.trim().toLowerCase(), count = 0;
-    prows.forEach(function (r) {
-      var ok = (active === 'all' || r.getAttribute('data-domain') === active) && (!q || $('.name', r).textContent.toLowerCase().indexOf(q) !== -1 || r.getAttribute('data-domain').indexOf(q) !== -1);
-      r.classList.toggle('hide', !ok); if (ok) count++;
-    });
-    none.hidden = count !== 0;
-  }
-  search.addEventListener('input', applyFilters);
-  $$('.filter').forEach(function (b) {
-    b.addEventListener('click', function () {
-      $$('.filter').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
-      b.setAttribute('aria-pressed', 'true'); active = b.getAttribute('data-filter'); applyFilters();
-    });
-  });
-  prows.forEach(function (r) {
-    var h = $('.prow-h', r);
-    h.addEventListener('click', function () {
-      var open = r.classList.contains('open');
-      prows.forEach(function (o) { o.classList.remove('open'); $('.prow-h', o).setAttribute('aria-expanded', 'false'); });
-      if (!open) { r.classList.add('open'); h.setAttribute('aria-expanded', 'true'); }
-    });
-  });
-
   /* ---- accordions ---- */
   function wire(sel, single) {
     var items = $$(sel + ' .acc-item');
@@ -905,6 +847,83 @@
   }
   wire('#certAccordion', true);
   wire('#skillAccordion', true);
+
+  /* ---- binary/hex rain behind the hero ---- */
+  (function () {
+    var c = $('#rain'); if (!c || reduce) return;
+    var x = c.getContext('2d'), cols = [], fs = 14, chars = '01abcdef0123456789';
+    function size() { var r = c.getBoundingClientRect(); c.width = r.width; c.height = r.height; cols = []; for (var i = 0; i < Math.floor(r.width / fs); i++) cols.push(Math.random() * r.height / fs); }
+    size(); window.addEventListener('resize', size);
+    var last = 0;
+    function draw(t) {
+      if (t - last > 70 && !document.hidden) {
+        last = t;
+        x.fillStyle = 'rgba(var(--bgc),.14)'; x.fillRect(0, 0, c.width, c.height);
+        x.font = fs + 'px "Geist Mono", monospace';
+        for (var i = 0; i < cols.length; i++) {
+          x.fillStyle = Math.random() > .96 ? 'rgba(160,210,255,.9)' : 'rgba(var(--acc),.45)';
+          x.fillText(chars[(Math.random() * chars.length) | 0], i * fs, cols[i] * fs);
+          if (cols[i] * fs > c.height && Math.random() > .975) cols[i] = 0;
+          cols[i] += 1;
+        }
+      }
+      requestAnimationFrame(draw);
+    }
+    requestAnimationFrame(draw);
+  })();
+
+  /* ---- light / dark mode ---- */
+  (function () {
+    var b = $('#themeToggle'); if (!b) return;
+    var root = document.documentElement, meta = document.querySelector('meta[name="theme-color"]');
+    function paint() { if (meta) meta.setAttribute('content', root.getAttribute('data-theme') === 'light' ? '#f6f8fc' : '#070b14'); }
+    paint();
+    b.addEventListener('click', function () {
+      var n = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      root.setAttribute('data-theme', n);
+      try { localStorage.setItem('hea-theme', n); } catch (e) {}
+      paint();
+    });
+  })();
+
+  /* ---- terminal card: types the About me text (follows EN/FR) ---- */
+  (function () {
+    var box = $('#socLog'); if (!box) return;
+    var token = 0;
+    function run() {
+      var my = ++token, l = document.documentElement.lang === 'fr' ? 'fr' : 'en';
+      var paras = $$('#aboutSrc [data-en]:not(h2)').map(function (e) { return e.getAttribute('data-' + l) || e.textContent; });
+      box.innerHTML = '';
+      var h = document.createElement('span'); h.className = 'h'; h.textContent = l === 'fr' ? '# À propos de moi' : '# About me'; box.appendChild(h);
+      var els = paras.map(function (t) { var p = document.createElement('p'); box.appendChild(p); return p; });
+      var tags = $('#aboutSrc .about-tags'); function addTags() { if (tags && my === token) { var d = tags.cloneNode(true); d.className = 'about-tags'; d.removeAttribute('style'); box.appendChild(d); } }
+      if (reduce) { paras.forEach(function (t, i) { els[i].textContent = t; }); addTags(); return; }
+      var pi = 0, ci = 0;
+      (function step() {
+        if (my !== token) return; if (pi >= paras.length) { addTags(); return; }
+        ci += 2; els[pi].textContent = paras[pi].slice(0, ci);
+        if (ci >= paras[pi].length) { pi++; ci = 0; setTimeout(step, 350); } else setTimeout(step, 16);
+      })();
+    }
+    window.socRun = run; run();
+  })();
+
+  /* ---- terminal line: types the fields I work in ---- */
+  (function () {
+    var el = $('#typed'); if (!el) return;
+    var words = ['threat detection', 'log analysis', 'network security', 'incident response'], wi = 0, ci = 0, del = false;
+    if (reduce) { el.textContent = 'threat detection'; return; }
+    function step() {
+      var w = words[wi];
+      el.textContent = w.slice(0, ci);
+      var t = del ? 32 : 75;
+      if (!del && ci === w.length) { del = true; t = 1500; }
+      else if (del && ci === 0) { del = false; wi = (wi + 1) % words.length; t = 350; }
+      else ci += del ? -1 : 1;
+      setTimeout(step, t);
+    }
+    ci = 0; step();
+  })();
 
   /* ---- Safari without scroll-driven animations: same progress bar and hero exit, throttled to one frame ---- */
   if (!reduce && !(window.CSS && CSS.supports && CSS.supports('animation-timeline: scroll()'))) {
